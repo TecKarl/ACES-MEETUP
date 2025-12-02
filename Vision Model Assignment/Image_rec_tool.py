@@ -46,7 +46,7 @@ with tab1:
     if st.button("Analyze Image"):
         with st.spinner("Analyzing..."):
             output_area.subheader("Image description")
-            output_area.write(get_file_desc(base64_image))
+            output_area.write(get_file_desc(base64_image)) # type: ignore
     
     
 
@@ -91,7 +91,7 @@ with tab2:
     if st.button("Scan Image"):
         with st.spinner("Scanning..."):
             analysis_box.subheader("Scan Results")
-            analysis_box.write(get_url_desc(base64_picture))
+            analysis_box.write(get_url_desc(base64_picture)) # type: ignore
 
 
     
